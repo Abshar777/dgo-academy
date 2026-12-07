@@ -84,7 +84,7 @@ const TermsAndCondition: React.FC = () => {
                             <p>
                               To become a member, you must be at least 17 years
                               old and should be invited by a member of DGO
-                              International after the complete payment of fee.
+                              Academy after the complete payment of fee.
                             </p>
                           </li>
                           <li>
