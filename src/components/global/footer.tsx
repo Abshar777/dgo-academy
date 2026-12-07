@@ -201,6 +201,7 @@ export default function MainFooter() {
                   <li><a href="/privacy-policy">privacy policy</a></li>
                   <li><a href="/privacy-policy#cookies">cookie policy</a></li>
                   <li><a href="/termsandcondition">terms & conditions</a></li>
+                  <li><a href="/payment-refund-policy">payment & refund policy</a></li>
                   <CookiePreferencesLink />
                 </ul>
               </div>
